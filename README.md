@@ -157,9 +157,9 @@ sudo docker run --name cpipe3 --runtime=nvidia --net=host -e TZ=Asia/Shanghai --
 
 ```bash
 # X86_64
-wget http://code-x.oss-cn-hangzhou.aliyuncs.com/zh/__docker__/cpipe4.2.6_x86.tar.zst
-docker load -i cpipe4.2.6_x86.tar.zst
-sudo docker run --name cpipe4 --runtime=nvidia --net=host -e TZ=Asia/Shanghai --env LANG="zh_CN.UTF-8" -dit -v ~:/host --privileged --shm-size=8g cpipe4.3.0 /bin/bash
+wget http://code-x.oss-cn-hangzhou.aliyuncs.com/zh/__docker__/cpipe4.4.0_x86.tar.zst
+docker load -i cpipe4.4.0_x86.tar.zst
+sudo docker run --name cpipe4 --runtime=nvidia --net=host -e TZ=Asia/Shanghai --env LANG="zh_CN.UTF-8" -dit -v ~:/host --privileged --shm-size=8g cpipe4.4.0 /bin/bash
 
 # RK3588
 wget http://code-x.oss-cn-hangzhou.aliyuncs.com/zh/__docker__/cpipe4.2.6rk3588.tar.zst
@@ -179,13 +179,13 @@ sudo docker run --name cpipe4 --runtime=nvidia --net=host -e TZ=Asia/Shanghai --
 
 ### 版本更新记录
 
-### CPIPE4.4.0版本:
+### CPIPE4.4.1版本:
 1. 全面升级CPipe Web页面, 支持更丰富的功能和更友好的用户体验
 2. 新增报警节点AlarmReport: 无需用户编写代码, 通过简单配置即可实现报警功能, 支持文本/图片/视频/文件/MQTT多种报警方式, 并保存本地, 且通过Web页面实时显示报警信息
 3. 全新Web页面支持日志实时显示功能
-<img src="doc/web/home.jpg" width="420" alt="首页：摄像头、算法节点与检测区域"><br>
-<img src="doc/web/logs.jpg" width="420" alt="日志：运行状态实时输出"><br>
-<img src="doc/web/alarms.jpg" width="420" alt="报警：告警检索与回放"><br>
+4. 新增license不匹配原因提示
+5. 优化报警页面直接报警结果处理选项和报警数量统计曲线页面
+6. 制作CPipe license申请/管理平台,申请单可下发微信通知进行授权
 
 ### CPIPE4.3.2版本:
 1. MCPStreamer节点新增参数just_return_box_json, 支持只返回box JSON(Box.box_josn变量数据,可自定义内容)数据, 不返回其他Box信息
